@@ -22,6 +22,12 @@ npm run build
 - 상담 이메일: raven@blackmap.kr. 전화번호는 게시하지 않습니다.
 - 소개자료의 프레임워크 비교 점수와 타사에 대한 비교 주장은 홈페이지에 게시하지 않았습니다.
 
+## 게임
+
+- 게임 소개: `index.html`의 `#games` 섹션, 이미지는 `games/`
+- 젤리보트 개인정보처리방침: `jellyboat/privacy/index.html` → https://blackmap.kr/jellyboat/privacy/ (구글 플레이 스토어 등록에 사용하는 주소)
+- 하단 사업자 정보는 영문 사업자등록증명과 철자까지 같게 유지 (D-U-N-S, Play Console과 일치해야 함)
+
 ## GitHub / Vercel
 
 GitHub 저장소의 `main` 브랜치를 Vercel 프로젝트에 연결합니다. Framework Preset은 Other, Build Command는 `npm run build`, Output Directory는 `dist`입니다. 설정은 `vercel.json`에 포함되어 있습니다.
